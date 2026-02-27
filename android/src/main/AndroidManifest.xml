@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="app.rkz.flutter_airgap">
+    <application>
+        <activity
+            android:name="app.rkz.airgap.sdk.scanner.QRScannerActivity"
+            android:exported="false" />
+        <activity
+            android:name="app.rkz.airgap.sdk.player.QRPlayerActivity"
+            android:exported="false" />
+    </application>
+</manifest>

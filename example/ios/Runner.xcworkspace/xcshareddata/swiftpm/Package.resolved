@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "airgapkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rkz-app/AirgapKit",
+      "state" : {
+        "branch" : "main",
+        "revision" : "5e4a72b9c3bb2d286441b71ac408a59c4617a4ea"
+      }
+    }
+  ],
+  "version" : 2
+}
