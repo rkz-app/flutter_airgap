@@ -57,7 +57,7 @@ public class FlutterAirgapPlugin: NSObject, FlutterPlugin, UIAdaptivePresentatio
            result(makeError("Data is invalid. Should be base64 encoding"))
            return
        }
-        let title = dict["title"] as? String ?? "QR Player
+        let title = dict["title"] as? String ?? "QR Player"
         let player = QRPlayerViewController(data: data, title: title)
         player.onClose = { [weak self] in
             guard let self = self else {
